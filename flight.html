@@ -1,0 +1,734 @@
+html codes
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="content" content="text/html; charset=utf-8">
+        <title>My Flight</title>
+        <link rel="stylesheet" href="trav.css">
+    </head>
+    <body>
+        <div id="checkmine"><img src="door-closed-fill.svg" style="width: 15px;height: 15px;"> </div>
+        <div class="myspan"><img src="door-closed.svg" style="width: 15px;height: 15px;">&nbsp;&nbsp;Logo </div>
+        <div id="mycontainer">
+            <img src="london2.jpg" style="width: 1349px;height: 700px;">
+            <div class="insidecon">
+                <div id="smalldiv">
+                    <div id="myflight1" onclick="myFlightTicket('myflight')" ><img src="airplane.svg" style="width: 15px;height: 15px;filter: brightness(0) invert(1);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Flight</div>
+                    <div id="myhotel1" onclick="myFlightTicket('myhotel')"><img src="cup-hot.svg" style="width: 15px;height: 15px;filter: brightness(0) invert(1);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hotel</div>
+                    <div id="myrental1" onclick="myFlightTicket('myrental')"><img src="coin.svg" style="width: 15px;height: 15px;filter: brightness(0) invert(1);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rental</div>
+                </div>
+                <marquee class="marquee1">Click on each item above to get the contents</marquee>
+                <!--Show the contents of the flight-->
+                <div id="myflight" class="content">
+                    <label class="travelwithus">Travel the world with us</label>
+                    <label id="Too">To</label>
+                    <label class="Fromm">From</label>
+                    <label>
+                        <form>
+                            <label id="input1"><input type="text" name="name" placeholder="Arriving at"></label>
+                            <label class="input2"><input type="text" name="name1" placeholder="Departing from"></label>
+                            <label id="input3"><input type="submit" value="Search and find dates"></label>
+                        </form>
+                    </label>
+                </div>
+
+                <!--Show the contents of the hotel-->
+                <div id="myhotel" class="content">
+                    <label class="besthotel">Find the best hotels</label>
+                    <label id="book">Book a hotel with us and get the best fares and promotions.</label>
+                    <label class="weknow">We know hotels - we know comfort.</label>
+                    <form>
+                        <label id="input4"><input type="submit" value="Search Hotels"> </label>
+                    </form>
+                </div>
+
+                <!--Show the contents of the rental-->
+                <div id="myrental" class="content">
+                    <label class="world1">Best car rental in the world!</label>
+                    <label id="discount1">DISCOUNT!</label>
+                    <label class="special">Special offer if you book today: 25% off anywhere in the world with CarServiceRentalRUs</label>
+                    <form>
+                        <label id="input5">
+                            <input type="text" name="name" placeholder="Pick-up point">
+                            <label class="input6">
+                                <input type="submit" value="Search Availability">
+                            </label>
+                        </label>
+                    </form>
+                </div>
+                <script>
+                    function myFlightTicket(id){
+                        //hide all contents
+                        document.querySelectorAll('.content').forEach(div => div.style.display = 'none');
+                        //show only the clicked one
+                        document.getElementById(id).style.display = 'block';
+                    }
+                </script>
+            </div>
+        </div>
+        <div class="color1">
+            <label class="mygood">Good Offers Right Now</label>
+            <label id="upto">Up to 50% discount.</label>
+            <label class="picture1"><img src="cinqueterre.jpg"></label>
+            <label id="ciq">Cinque Terre</label>
+            <label class="picture2"><img src="newyork2.jpg"></label>
+            <label id="newyorkk">New York</label>
+            <label class="pisaa"><img src="pisa.jpg"></label>
+            <label id="pisa1">Pisa</label>
+            <label class="picture3"><img src="sanfran.jpg"> </label>
+            <label id="san">San Francisco</label>
+            <label class="myparis"><img src="paris.jpg"></label>
+            <label id="par">Paris</label>
+            <label class="explor">Explore Nature</label>
+            <label id="travell">Travel with us and see nature at its finest.</label>
+            <label class="ocea"><img src="ocean2.jpg"></label>
+            <label id="mountains1"><img src="mountains2.jpg"></label>
+            <div id="leftwhitespace">
+                <label class="west1">West Coast, Norway</label>
+                <label id="round1">Roundtrip from $79</label>
+                <label class="Praesent">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</label>
+                <form>
+                    <label id="myInput"><input type="submit" value="Buy Tickets"></label>
+                </form>
+            </div>
+            <div class="rightwhitespace">
+                <label id="aus">Mountains, Austria</label>
+                <label class="one1">One-way from $39</label>
+                <label class="Praesent3">Praesent tincidunt sed tellus ut rutrum sed vitae justo.</label>
+                <form>
+                    <label id="Praesent4"><input type="submit" value="Buy Tickets"></label>
+                </form>
+            </div>
+            <div class="black1">
+                <label id="get1">Get the best offers first!</label>
+                <label class="join1">Join our newsletter.</label>
+                <label id="email">E-mail</label>
+                <form>
+                    <label class="getClass"><input type="text" name="name" placeholder="Your Email here"></label>
+                    <label class="input7"><input type="submit" value="Subscribe"></label>
+                </form>
+            </div>
+            <label id="con12">Contact</label>
+            <label class="book1">Let us book your next trip!</label>
+            <label id="state"><img src="flag.svg" style="width: 15px;height: 15px;">&nbsp;&nbsp;&nbsp;&nbsp; Chicago, US</label>
+            <label class="num"><img src="telephone.svg" style="width: 15px;height: 15px;">&nbsp;&nbsp;&nbsp;&nbsp; Phone: +2348066023002</label>
+            <label class="email"><img src="envelope.svg" style="width: 15px; height: 15px;">&nbsp;&nbsp;&nbsp;&nbsp; Email: talentedvitalis@gmail.com</label>
+            <div class="form101">
+                <form>
+                    <label class="input8"><input type="text" name="name" placeholder="Name" required></label>
+                    <label id="input9"><input type="text" name="name2" placeholder="Email" required></label>
+                    <label class="input10"><input type="text" name="name3" placeholder="Message" required></label>
+                    <label id="input11"><input type="submit" value="Send Message"></label>
+                </form>
+            </div>
+            <label class="findMe">Find Us On</label>
+            <label class="lab1"><img src="envelope.svg" style="width: 10px; height: 10px;"></label>
+            <label class="lab2"><img src="envelope.svg" style="width: 10px; height: 10px;"></label>
+            <label class="lab3"><img src="envelope.svg" style="width: 10px; height: 10px;"></label>
+            <label class="lab4"><img src="envelope.svg" style="width: 10px; height: 10px;"></label>
+            <label class="lab5"><img src="envelope.svg" style="width: 10px; height: 10px;"></label>
+            <label class="lab6"><img src="envelope.svg" style="width: 10px; height: 10px;"></label>
+            <label class="pow1">Powered by <span id="pow2"><a href="#">w3.CSS</a></span></label>
+        </div>
+    </body>
+</html>
+
+css codes
+*{
+    margin: 0;
+    padding: 0;
+}
+#mycontainer{
+    position: relative;
+    margin-top: 2px;
+    background-color: #ddd;
+}
+.insidecon{
+    position: absolute;
+    background-color: white;
+    width: 870px;
+    height: 300px;
+    bottom: 0;
+    margin-left: 237px;
+    margin-bottom: 185px;
+}
+#smalldiv{
+    position: absolute;
+    background-color: black;
+    width: 870px;
+    height: 43px;
+}
+.content{
+    display: none;/* hide all by default */
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+}
+#myflight1{
+    position: absolute;
+    color: white;
+    background-color: brown;
+    width: 100px;
+    height: 32px;
+    text-align: center;
+    padding-top: 11px;
+}
+#myflight1:hover{
+    background-color: #ddd;
+    cursor: pointer;
+    color: black;
+}
+#myhotel1{
+    position: absolute;
+    padding-top: 11px;
+    width: 100px;
+    height: 32px;
+    text-align: center;
+    margin-left: 100px;
+    color: white;
+}
+#myhotel1:hover{
+    background-color: #ddd;
+    cursor: pointer;
+    color: black;
+}
+#myrental1{
+    position: absolute;
+    padding-top: 11px;
+    width: 100px;
+    height: 32px;
+    text-align: center;
+    margin-left: 198px;
+    color: white;
+}
+#myrental1:hover{
+    background-color: #ddd;
+    color: black;
+    cursor: pointer;
+}
+.myspan{
+    color: red;
+    font-size: x-large;
+    width: 100px;
+    height: 42px;
+    text-align: center;
+    padding-top: 10px;
+}
+.myspan:hover{
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+#checkmine{
+    position: absolute;
+    margin-left: 1310px;
+    margin-right: 50px;
+    padding-top: 20px;
+    width: 34px;
+    height: 32px;
+    padding-left: 5px;
+}
+#checkmine:hover{
+    background-color: red;
+    cursor: pointer;
+}
+.travelwithus{
+    position: absolute;
+    color: black;
+    margin-top: 80px;
+    margin-left: 20px;
+    font-size: x-large;
+}
+#Too{
+    position: absolute;
+    margin-top: 120px;
+    margin-left: 450px;
+}
+.Fromm{
+    position: absolute;
+    margin-top: 120px;
+    margin-left: 20px;
+}
+#input1 [type="text"]{
+    position: absolute;
+    margin-top: 140px;
+    margin-left: 450px;
+    width: 400px;
+    height: 35px;
+}
+.input2 [type="text"]{
+    position: absolute;
+    margin-top: 140px;
+    margin-left: 20px;
+    width: 400px;
+    height: 35px;
+}
+#input3 [type="submit"]{
+    position: absolute;
+    margin-top: 200px;
+    margin-left: 20px;
+    width: 150px;
+    height: 50px;
+    color: white;
+    background-color: chocolate;
+    border: 0;
+}
+#input3 [type="submit"]:hover{
+    background-color: #ddd;
+    cursor: pointer;
+    color: black;
+}
+.besthotel{
+    position: absolute;
+    margin-top: 80px;
+    margin-left: 10px;
+    color: black;
+    font-size: x-large;
+}
+#book{
+    position: absolute;
+    margin-top: 120px;
+    margin-left: 10px;
+    
+}
+.weknow{
+    position: absolute;
+    margin-top: 149px;
+    margin-left: 10px;
+}
+#input4 [type="submit"]{
+    position: absolute;
+    margin-top: 200px;
+    margin-left: 10px;
+    width: 130px;
+    height: 50px;
+    background-color: chocolate;
+    color: white;
+    border: 0;
+}
+#input4 [type="submit"]:hover{
+    background-color: #ddd;
+    cursor: pointer;
+    color: black;
+}
+.world1{
+    position: absolute;
+    margin-top: 50px;
+    margin-left: 10px;
+    font-size: x-large;
+}
+#discount1{
+    position: absolute;
+    margin-top: 90px;
+    margin-left: 10px;
+    font-size: large;
+    background-color: brown;
+    color: white;
+    width: 100px;
+    height: 27px;
+    text-align: center;
+    padding-top: 3px;
+}
+.special{
+    position: absolute;
+    margin-top: 95px;
+    margin-left: 116px;
+}
+#input5 [type="text"]{
+    position: absolute;
+    margin-top: 130px;
+    margin-left: 10px;
+    width: 830px;
+    height: 40px;
+}
+.input6 [type="submit"]{
+    position: absolute;
+    margin-top:210px ;
+    margin-left: 10px;
+    width: 160px;
+    height: 40px;
+    background-color: chocolate;
+    color: white;
+    border: 0;
+}
+.input6 [type="submit"]:hover{
+    background-color: #ddd;
+    cursor: pointer;
+    color: black;
+}
+.mygood{
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 140px;
+    font-size: large;
+}
+#upto{
+    position: absolute;
+    margin-top: 60px;
+    margin-left: 140px;
+}
+.picture1 img{
+    position: absolute;
+    margin-top: 90px;
+    margin-left: 140px;
+    width: 500px;
+    height: 400px;
+}
+#ciq{
+    position: absolute;
+    margin-top: 460px;
+    margin-left: 156px;
+    color:white;
+    font-size: large;
+}
+.picture2 img{
+    position: absolute;
+    margin-top: 90px;
+    margin-left: 656px;
+    width: 250px;
+    height: 195px;
+}
+#newyorkk{
+    position: absolute;
+    margin-top: 260px;
+    margin-left: 670px;
+    color: white;
+    font-size: large;
+}
+.pisaa img{
+    position: absolute;
+    margin-top: 300px;
+    margin-left: 656px;
+    width: 250px;
+    height: 190px;
+}
+#pisa1{
+    position: absolute;
+    margin-top: 460px;
+    margin-left: 670px;
+    font-size: large;
+    color: white;
+}
+.marquee1{
+    position: absolute;
+    color: green;
+    margin-top: 50px;
+}
+.picture3 img{
+    position: absolute;
+    margin-top: 90px;
+    margin-left: 920px;
+    width: 250px;
+    height: 195px;
+}
+#san{
+    position: absolute;
+    margin-top: 260px;
+    margin-left: 930px;
+    font-size: large;
+    color: white;
+}
+.myparis img{
+    position: absolute;
+    margin-top: 300px;
+    margin-left: 920px;
+    width: 250px;
+    height: 190px;
+}
+#par{
+    position: absolute;
+    margin-top: 460px;
+    margin-left: 930px;
+    font-size: large;
+    color: white;
+}
+.explor{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 530px;
+    font-size: large;
+}
+#travell{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 570px;
+}
+.color1{
+    background-color: #ddd;
+    width: 1349px;
+    height: 2000px;
+}
+.ocea img{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 610px;
+    width: 500px;
+    height: 270px;
+}
+#mountains1 img{
+    position: absolute;
+    margin-top: 610px;
+    margin-left: 657px;
+    width: 510px;
+    height: 270px;
+}
+#leftwhitespace{
+    background-color: white;
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 880px;
+    width: 500px;
+    height: 210px;
+}
+.rightwhitespace{
+    background-color: white;
+    position: absolute;
+    margin-left: 657px;
+    margin-top: 880px;
+    width: 510px;
+    height: 210px;
+}
+.west1{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 13px;
+    font-size: x-large;
+}
+#round1{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 60px;
+    color:darkgray;
+}
+.Praesent{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 100px;
+}
+#myInput [type="submit"]{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 140px;
+    width: 100px;
+    height: 50px;
+    border: 0;
+    background-color: white;
+}
+#myInput [type="submit"]:hover{
+    background-color: #ccc;
+    cursor: pointer;
+}
+#aus{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 13px;
+    font-size: x-large;
+}
+.one1{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 60px;
+    color: darkgray;
+}
+.Praesent3{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 100px;
+}
+#Praesent4 [type="submit"]{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 140px;
+    width: 100px;
+    height: 50px;
+    border: 0;
+    background-color: white;   
+}
+#Praesent4 [type="submit"]:hover{
+    background-color: #ccc;
+    cursor: pointer;
+}
+.black1{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 1120px;
+    background-color:gray;
+    width: 1027px;
+    height: 250px;   
+}
+.black1:hover{
+    background-color: black;
+    cursor: pointer;
+}
+#get1{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 30px;
+    font-size: xx-large;
+    color: white;
+}
+.join1{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 80px;
+    color: white;
+}
+#email{
+    position: absolute;
+    margin-left: 20px;
+    margin-top: 120px;
+    color: white;
+}
+.getClass [type="text"]{
+    position: absolute;
+    margin-top: 140px;
+    margin-left: 20px;
+    width: 987px;
+    height: 40px;
+}
+.input7 [type="submit"]{
+    position: absolute;
+    margin-top: 190px;
+    margin-left: 20px;
+    width: 100px;
+    height: 50px;
+    background-color: brown;
+    border: 0;
+    color: white;
+}
+.input7 [type="submit"]:hover{
+    background-color:burlywood;
+    cursor: pointer;
+    color: black;
+}
+#con12{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 1400px;
+    font-size: xx-large;
+}
+.book1{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 1450px;
+}
+#state{
+    position:absolute;
+    margin-left: 140px;
+    margin-top: 1490px;
+}
+.num{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 1515px;
+}
+.email{
+    position:absolute;
+    margin-left: 140px;
+    margin-top: 1545px;
+}
+.input8 [type="text"]{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 1587px;
+    width: 1027px;
+    height: 47px;
+}
+#input9 [type="text"]{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 1655px;
+    width: 1027px;
+    height: 47px;
+}
+.input10 [type="text"]{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 1720px;
+    width: 1027px;
+    height: 47px;
+}
+#input11 [type="submit"]{
+    position: absolute;
+    margin-left: 140px;
+    margin-top: 1785px;
+    width: 160px;
+    height: 50px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    border: 0;
+}
+#input11 [type="submit"]:hover{
+    background-color: gray;
+    color: black;
+    cursor: pointer;
+}
+.findMe{
+    position: absolute;
+    margin-left: 655px;
+    margin-top: 1840px;
+    color: gray;
+    font-size: large;
+}
+.lab1{
+    position: absolute;
+    margin-left: 655px;
+    margin-top: 1890px;
+}
+.lab1:hover{
+    cursor: pointer;
+}
+.lab2{
+    position: absolute;
+    margin-left: 670px;
+    margin-top: 1890px;
+}
+.lab2:hover{
+    cursor: pointer;
+}
+.lab3{
+    position: absolute;
+    margin-left: 686px;
+    margin-top: 1890px;
+}
+.lab3:hover{
+    cursor: pointer;
+}
+.lab4{
+    position: absolute;
+    margin-left: 702px;
+    margin-top: 1890px;
+}
+.lab4:hover{
+    cursor: pointer;
+}
+.lab5{
+    position: absolute;
+    margin-left: 717px;
+    margin-top: 1890px;
+}
+.lab5:hover{
+    cursor: pointer;
+}
+.lab6{
+    position: absolute;
+    margin-left: 732px;
+    margin-top: 1890px;
+}
+.lab6:hover{
+    cursor: pointer;
+}
+.pow1{
+    position: absolute;
+    margin-left: 645px;
+    margin-top: 1940px;
+    color: gray;
+}
+.pow1 a{
+    color: gray;
+}
+.pow1 a:hover{
+    color: brown;
+    cursor: pointer;
+}
